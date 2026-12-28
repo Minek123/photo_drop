@@ -3,7 +3,6 @@
   Copies photos and videos from an Android phone to a Windows PC,
   over your home wifi, with one tap.
 
-  by Minek and Claude, December 2026
   https://www.minek.com/android_photo_drop/
 =====================================================================
 
