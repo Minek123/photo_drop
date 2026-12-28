@@ -1,0 +1,5 @@
+; Copy this file to photo_drop.cfg and add a section from each phone's Setup screen.
+listen_ip   = 0.0.0.0
+port        = 8737
+folder      = C:\phone_photos
+split_month = no

@@ -1,0 +1,10 @@
+/photo_drop.cfg
+/state/
+*.apk
+*.exe
+*.log
+*.zip
+*.keystore
+*.jks
+/install_log.txt
+/photo_app_plan.md
